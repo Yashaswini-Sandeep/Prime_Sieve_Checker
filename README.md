@@ -9,7 +9,7 @@ R scripts that check if an integer is prime and find all prime numbers up to N u
 
 ## How to Run
 
-1. Open `prime_checker.R` in **RStudio**
+1. Open `Prime_Sieve.R` in **RStudio**
 2. Click the **Source** button (top-right of the editor)
 3. Follow the prompts in the console
 
